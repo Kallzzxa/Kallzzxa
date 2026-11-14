@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-- 📍 Based in **Bogor, Indonesia**
+- 📍 Based in **Indonesia**
 - 🎂 **15 years old** enthusiast coder
 - 💡 Learning the ins and outs of **Backend Development** & system logic
 - 🛠️ Currently experimenting with database design, APIs, and low-level programming
