@@ -1,33 +1,42 @@
 <div align="center">
 
-<img src="https://github.com/Kallzzxa.png" width="120" alt="Kall" />
+<img src="https://github.com/Kallzzxa.png" width="120" style="border-radius:50%" alt="Kall" />
 
-# Kall
+# Hi, I'm Kall 👋
 
-**Backend Developer** · Indonesia
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D26A&center=true&vCenter=true&width=500&lines=Backend+Developer;SA-MP+Tooling+Builder;Always+Learning+%26+Breaking+Things)](https://github.com/Kallzzxa)
 
-Building backend systems, tools, and client-side utilities for the SA-MP ecosystem.
+![Visitors](https://komarev.com/ghpvc/?username=Kallzzxa&color=00d26a&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/Kallzzxa?style=for-the-badge&color=00d26a&logo=github)
 
 </div>
 
 ---
 
-## About
+## 🚀 About Me
 
-I'm a backend developer who enjoys working on system logic, APIs, and database design. Most of my projects revolve around SA-MP, covering custom clients, anti-cheat, and tooling that improves the player experience.
+- 📍 Based in **Indonesia**
+- 💻 **Begginer Backend Developer** Learning in API System, Database Logic, And
+---
 
-## Projects
+## 📦 Featured Projects
 
-### [SA-MP Mobile Launcher](https://github.com/Kallzzxa/SA-MP-Mobile-Launcher)
-A custom client and launcher for SA-MP on mobile.
+| My Project | Description |
+| :--- | :--- |
+| [**SA-MP Mobile Launcher (Open Source) **](https://github.com/Kallzzxa/SA-MP-Mobile-Launcher) | Custom client & launcher for SA-MP on mobile |
+| [**SA-MP TTS (Open Source) **](https://github.com/Kallzzxa/SA-MP-TTS) | Text-to-speech integration for SA-MP |
+| [**AntiCheat Client-Side (Closed Source)**](https://github.com/Kallzzxa/AntiCheat-ClientSide) | Client-side anti-cheat for SA-MP |
+| [**Application Tokoku Notifer(Closed Source)**](https://github.com/Kallzzxa/tokoku-notifer) | Retrieve the inbox from Gmail and send notifications to the application, using a Node.js server as an intermediary between Gmail and the app. |
 
-### [SA-MP TTS](https://github.com/Kallzzxa/SA-MP-TTS)
-Text-to-speech integration for SA-MP.
+---
 
-### [AntiCheat Client-Side](https://github.com/Kallzzxa/AntiCheat-ClientSide)
-Client-side anti-cheat for SA-MP.
+## 🛠️ Tech Stack
 
-## Tech Stack
+<div align="center">
+
+![Go](https://skillicons.dev/icons?i=go,python,java,cpp,kotlin,js,php,lua&theme=dark)
+
+</div>
 
 | Area | Technologies |
 | :--- | :--- |
@@ -35,14 +44,10 @@ Client-side anti-cheat for SA-MP.
 | Mobile & Web | Kotlin, JavaScript, PHP |
 | Game Scripting | Pawn, Lua |
 
-## Currently Learning
-
-- Database design
-- API development
-- Low-level programming
-
 ---
 
-<p align="center">
-  <i>Keep coding, keep breaking things, keep learning.</i>
-</p>
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readm
