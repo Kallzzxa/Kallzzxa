@@ -1,39 +1,48 @@
 <div align="center">
 
-# Hi, I'm Kall 👋
+<img src="https://github.com/Kallzzxa.png" width="120" alt="Kall" />
 
-**Beginner Backend Developer 🤓☝️**
+# Kall
 
-![Visitor Count](https://komarev.com/ghpvc/?username=Kallzzxa&color=00d26a&style=flat-square)
+**Backend Developer** · Indonesia
 
----
+Building backend systems, tools, and client-side utilities for the SA-MP ecosystem.
 
-### 🚀 About Me
-
-- 📍 Based in **Indonesia**
-- 🎂 **15 years old** enthusiast coder
-- 💡 Learning the ins and outs of **Backend Development** & system logic
-- 🛠️ Currently experimenting with database design, APIs, and low-level programming
+</div>
 
 ---
 
-### 🛠️ Languages & Tools I'm Learning
+## About
 
-| Domain | Tech Stack / Languages |
+I'm a backend developer who enjoys working on system logic, APIs, and database design. Most of my projects revolve around SA-MP, covering custom clients, anti-cheat, and tooling that improves the player experience.
+
+## Projects
+
+### [SA-MP Mobile Launcher](https://github.com/Kallzzxa/SA-MP-Mobile-Launcher)
+A custom client and launcher for SA-MP on mobile.
+
+### [SA-MP TTS](https://github.com/Kallzzxa/SA-MP-TTS)
+Text-to-speech integration for SA-MP.
+
+### [AntiCheat Client-Side](https://github.com/Kallzzxa/AntiCheat-ClientSide)
+Client-side anti-cheat for SA-MP.
+
+## Tech Stack
+
+| Area | Technologies |
 | :--- | :--- |
-| **Backend & Systems** | Go, Python, Java, C++(tipis tipis) |
-| **Mobile & Web** | Kotlin, JavaScript, PHP |
-| **Scripting & Game Logic** | Pawn (Pawno), Lua |
+| Backend & Systems | Go, Python, Java, C++ |
+| Mobile & Web | Kotlin, JavaScript, PHP |
+| Game Scripting | Pawn, Lua |
 
----
+## Currently Learning
 
-#### 📊 GitHub Stats
+- Database design
+- API development
+- Low-level programming
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Kallzzxa&theme=dark&hide_border=true)
 ---
 
 <p align="center">
-  <i>"Keep coding, keep breaking things, and keep learning."</i>
+  <i>Keep coding, keep breaking things, keep learning.</i>
 </p>
-
-</div>
